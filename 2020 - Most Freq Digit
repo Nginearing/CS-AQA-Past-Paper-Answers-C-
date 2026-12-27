@@ -16,7 +16,7 @@ namespace Most_Freq_Digit
 
             for (int i = 0; i < amtNum; i++)
             {
-                Console.WriteLine("Enter a number: ");
+                Console.Write"Enter a number: ");
                 int num = int.Parse(Console.ReadLine());
 
                 digitDict.Add(num);
