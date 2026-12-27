@@ -4,10 +4,10 @@ namespace TranspositionCipher
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Please enter a string to encrypt:");
+            Console.Write("Please enter a string to encrypt: ");
             string strToEncrypt = Console.ReadLine();
 
-            Console.WriteLine("Please enter the amount of columns to use:");
+            Console.Write("Please enter the amount of columns to use: ");
             int colsToUse = int.Parse(Console.ReadLine());
 
             string alphaToEncrypt = "";
