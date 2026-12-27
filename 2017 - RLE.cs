@@ -4,7 +4,7 @@ namespace RLE
     {
         static void Main(string[] args)
         {
-            Console.Write("Enter a string to compress using RLE:");
+            Console.Write("Enter a string to compress using RLE: ");
             string toCompress = Console.ReadLine();
 
             string curCompress = "";
